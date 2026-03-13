@@ -1,3 +1,16 @@
+# Web前端作业项目（应届生练手）
+基于HTML/CSS/JavaScript/Vue.js开发的前端练手项目，包含基础页面布局、交互逻辑、Vue组件封装等核心内容，是前端入门实操的核心练习项目。
+
+## 技术栈
+HTML5 / CSS3 / JavaScript / Vue.js / Element UI
+
+## 运行步骤
+1. 克隆仓库：git clone https://github.com/miaomiao0414/web_homework.git
+2. 进入项目目录：cd web_homework
+3. 安装依赖（如有）：npm install
+4. 启动项目：npm run serve（或直接打开index.html文件）
+
+
 # vue-admin-template
 
 English | [简体中文](./README-zh.md)
